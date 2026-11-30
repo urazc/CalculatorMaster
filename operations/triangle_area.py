@@ -1,2 +1,3 @@
 def triangle_area(b, h):
-	return None
+	#area of a triangle is half the base multiplied by the height
+	return (0.5*b*h)
