@@ -1,2 +1,2 @@
 def square(number1):
-    return None
+    return number1 * 2
