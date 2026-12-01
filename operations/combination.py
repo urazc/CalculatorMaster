@@ -1,2 +1,3 @@
+import math
 def combination(n, r):
-return None
+	return math.factorial(n) // (math.factorial(r) * math.factorial(n-r)) 
