@@ -1,2 +1,5 @@
 def gcd(a, b):
-    return None
+    a, b = abs(a), abs(b)
+    while b:
+        a, b = b, a % b
+    return a

@@ -1,2 +1,4 @@
+import math
+
 def circle_area(r):
-    return None
+    return math.pi * r ** 2

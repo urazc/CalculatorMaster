@@ -1,2 +1,4 @@
+import math
+
 def sine(a):
-    return None
+    return math.sin(a)

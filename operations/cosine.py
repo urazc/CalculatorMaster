@@ -1,2 +1,4 @@
+import math
+
 def cosine(a):
-    return None
+    return math.cos(a)

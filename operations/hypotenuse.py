@@ -1,2 +1,4 @@
+import math
+
 def hypotenuse(a, b):
-    return None
+    return math.sqrt(a ** 2 + b ** 2)

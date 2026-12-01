@@ -1,2 +1,4 @@
+import math
+
 def permutation(n, r):
-    return None
+    return math.factorial(n) // math.factorial(n - r)

@@ -1,2 +1,3 @@
 def percentage(a, b):
-    return None
+    # a, b'nin yuzde kacidir
+    return (a / b) * 100

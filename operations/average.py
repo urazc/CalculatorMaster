@@ -1,2 +1,2 @@
 def average(a, b):
-    return None
+    return (a + b) / 2

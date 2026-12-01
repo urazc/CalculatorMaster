@@ -1,2 +1,4 @@
+import math
+
 def tangent(a):
-    return None
+    return math.tan(a)

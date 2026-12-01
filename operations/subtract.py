@@ -1,2 +1,2 @@
 def subtract(number1, number2):
-	return None
+	return number1 - number2

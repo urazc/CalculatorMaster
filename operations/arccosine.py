@@ -1,2 +1,4 @@
+import math
+
 def arccosine(a):
-    return None
+    return math.acos(a)

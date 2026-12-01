@@ -1,2 +1,4 @@
+import math
+
 def arcsine(a):
-    return None
+    return math.asin(a)
