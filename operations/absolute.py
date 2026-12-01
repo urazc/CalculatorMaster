@@ -1,2 +1,4 @@
 def absolute(a):
-    return None
+	if (a < 0):
+		return -(a)
+	return (a)
