@@ -1,2 +1,4 @@
+import math
+
 def log_base_10(a):
-    return None
+    return math.log(a, 10)
