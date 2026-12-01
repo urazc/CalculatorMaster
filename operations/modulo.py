@@ -1,2 +1,2 @@
 def modulo(a, b):
-    return None
+    return a % b
