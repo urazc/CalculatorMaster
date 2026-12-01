@@ -1,2 +1,4 @@
+import math
 def square_root(a):
-    return None
+    result = math.sqrt(a)
+    return result
