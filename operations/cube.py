@@ -1,2 +1,2 @@
 def cube(a):
-    return None
+    return a * a * a

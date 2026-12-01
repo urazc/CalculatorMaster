@@ -1,2 +1,4 @@
+import math
+
 def arctangent(a):
-    return None
+    return math.atan(a)

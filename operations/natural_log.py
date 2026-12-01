@@ -1,2 +1,4 @@
+import math
+
 def natural_log(a):
-	return None
+	return math.log(a)

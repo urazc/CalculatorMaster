@@ -1,2 +1,4 @@
+import math
+
 def degrees_to_radians(a):
-    return None
+    return math.radians(a)
