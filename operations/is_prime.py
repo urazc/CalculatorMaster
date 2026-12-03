@@ -9,5 +9,5 @@ def prime(n):
                 return False
             i += 1
         return True
-    return "ERROR"
+    return "Error"
     
