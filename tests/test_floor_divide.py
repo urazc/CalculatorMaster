@@ -29,3 +29,8 @@ def test_zero():
     # Test zero divided by a positive number.
     assert floor_divide(0, 5) == 0
 
+def test_invalid_input():
+    #Test non-numeric input is rejected in either position
+    assert floor_divide("a", 5) == "Error"
+    assert floor_divide(5, "a") == "Error"
+    assert floor_divide("a", "b") == "Error"
