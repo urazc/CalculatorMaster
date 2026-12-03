@@ -1,6 +1,6 @@
 
 def prime(n):
-    if type(number1) in (int, float):
+    if type(n) in (int, float):
         if n < 2:
             return False
         i = 2
