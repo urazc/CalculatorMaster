@@ -15,3 +15,6 @@ def test_sphere_volume():
 	assert sphere_volume(4.9) == pytest.approx(492.80698)
 	assert sphere_volume(5.3) == pytest.approx(623.61452)
 
+def test_invalid_input():
+	# Non-numeric input is rejected
+	assert sphere_volume('x') == "Error"
