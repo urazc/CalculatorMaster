@@ -10,7 +10,8 @@ def test_rectangle_perimeter():
     assert rectangle.Rectangle_perimeter(3, 4) == 14
 
 def test_invalid_input():
-    assert add("x", 6) == "Error"
-    assert add(5, "x") == "Error"
-    assert add("x", "y") == "Error"
+    rectangle = import_module("operations.Rectangle-perimeter")
+    assert rectangle.Rectangle_perimeter("x", 6) == "Error"
+    assert rectangle.Rectangle_perimeter(5, "x") == "Error"
+    assert rectangle.Rectangle_perimeter("x", "y") == "Error"
 
