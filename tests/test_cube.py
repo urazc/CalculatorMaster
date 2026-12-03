@@ -4,7 +4,7 @@ from operations.cube import cube
 
 # Test 1
 def test_int_cube():
-    # Check that the function can do intiger cubing
+    # Check that the function can do integer cubing
     assert cube(3) == 27
 
 # Test 2
