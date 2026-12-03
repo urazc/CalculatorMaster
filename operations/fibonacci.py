@@ -1,4 +1,8 @@
 def fibonacci(n):
+    if type(n) is not int:
+        return "Error"
+    if n < 0:
+        return "Error"
     if n <= 0:
         return 0 # returns 0 if n is less than or equal to 0
 
