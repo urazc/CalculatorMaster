@@ -10,5 +10,5 @@ def test_prime_for_prime_and_composite_numbers():
     assert prime(7) is True
     assert prime(9) is False
 def test_invalid_input():
-# Non-numeric input is rejected.
-assert prime("x") == "Error"
+    # Non-numeric input is rejected.
+    assert prime("x") == "Error"
