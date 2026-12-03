@@ -9,4 +9,4 @@ def average(a, b):
         return "Error"
     if type(b) is float and not math.isfinite(b):
         return "Error"
-    return (a + b) / 2
+    return (b + a) / 2
