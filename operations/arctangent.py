@@ -1,4 +1,6 @@
 import math
 
 def arctangent(a):
-    return math.atan(a)
+    if type(a) in (int, float):
+        return math.atan(a)
+    return "Error"
