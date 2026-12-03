@@ -1,6 +1,6 @@
 import math
 
-def Resctanle_perimeter(a, b):
+def Rectangle_perimeter(a, b):
  if type(a) not in (int, float):
      return "Error"
  if type(a) is float and not math.isfinite(a):
